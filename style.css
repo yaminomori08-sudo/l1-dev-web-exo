@@ -24,7 +24,7 @@ p {
 /* Titre */
 h1 {
   text-align: center;
-  color: #6fc3ff;
+  color: #ff9f43;
   margin-bottom: 25px;
   letter-spacing: 1px;
 }
@@ -32,6 +32,6 @@ h1 {
 /* Mise en valeur de la première lettre du paragraphe */
 p::first-letter {
   font-size: 1.6em;
-  color: #6fc3ff;
+  color: #ff9f43;
   font-weight: bold;
 }
