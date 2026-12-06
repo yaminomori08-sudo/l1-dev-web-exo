@@ -1,0 +1,4 @@
+1. Le dossier de travail contient mes fichiers en cours de modification, la zone de preparation (git add) rassemble les modifications a enregistrer, et l'historique (git commit) stocke definitivement un instantane dans le depot.
+2. Avant un git add, git status montre les fichiers non suivis ou modifies ; apres, il confirme qu'ils sont prets a etre commits.
+3. Un message clair decrit ce que fait le commit et permet de comprendre et retrouver les modifications dans l'historique.
+4. Git est un logiciel local de gestion de versions ; GitHub est un site qui heberge les depots Git en ligne pour sauvegarder et partager son code.
